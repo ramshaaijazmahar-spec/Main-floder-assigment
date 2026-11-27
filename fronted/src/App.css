@@ -1,0 +1,107 @@
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+h1 {
+  text-align: center;
+  color: #222;
+}
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+.form-container,
+.table-container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+h2 {
+  margin-top: 0;
+  color: #333;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+textarea {
+  height: 90px;
+  resize: vertical;
+}
+button {
+  padding: 11px 18px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 5px;
+  background: blue;
+  color: white;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.cancel-btn {
+  background: #64748b;
+  margin-left: 10px;
+}
+.message {
+  color: #15803d;
+  font-weight: bold;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+th,
+td {
+  padding: 13px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+th {
+  background: #2563eb;
+  color: white;
+}
+.edit-btn {
+  background: burlywood;
+  margin-right: 5px;
+}
+.delete-btn {
+  background: #dc2626;
+}
+@media (max-width: 700px) {
+  .container {
+    width: 95%;
+  }
+  .table-container {
+    overflow-x: auto;
+  }
+  table {
+    min-width: 650px;
+  }
+}
